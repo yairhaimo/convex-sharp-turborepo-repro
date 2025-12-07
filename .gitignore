@@ -27,6 +27,10 @@ out/
 build
 dist
 
+# Convex
+convex/_generated/
+**/convex/_generated/
+
 
 # Debug
 npm-debug.log*

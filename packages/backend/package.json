@@ -1,0 +1,29 @@
+{
+	"name": "@repo/backend",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./convex/_generated/api.js",
+		"./api": "./convex/_generated/api.js"
+	},
+	"scripts": {
+		"dev": "convex dev",
+		"codegen": "convex dev --once",
+		"deploy": "convex deploy",
+		"lint": "eslint . --max-warnings 0",
+		"check-types": "tsc --noEmit"
+	},
+	"dependencies": {
+		"ai": "^5.0.108",
+		"convex": "1.29.0",
+		"sharp": "0.33.5"
+	},
+	"devDependencies": {
+		"@repo/eslint-config": "workspace:*",
+		"@repo/typescript-config": "workspace:*",
+		"@types/node": "^24.10.1",
+		"eslint": "^9.28.0",
+		"typescript": "^5.9.2"
+	}
+}
